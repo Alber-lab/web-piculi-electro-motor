@@ -326,9 +326,43 @@
             <div
               class="bg-surface-container-lowest rounded shadow-sm flex flex-col justify-between overflow-hidden hover:shadow-md transition-shadow">
               <div>
-                <div class="w-full h-44 bg-cover bg-center"
-                  data-alt="Heavy forklift traction and steering electric motor undergoing maintenance, copper windings and armature on industrial work table, close-up clean technical shot"
-                  style="background-image: url('MOTOR_CARRETILLA_TALLER.jpg')">
+                <!-- Carrusel en la imagen superior (h-44) manteniendo el tamaño y estética de la tarjeta -->
+                <div class="mini-slider relative w-full h-44 overflow-hidden group bg-surface-container-highest"
+                  data-alt="Heavy forklift traction and steering electric motor undergoing maintenance, copper windings and armature on industrial work table, close-up clean technical shot">
+
+                  <div class="mini-slide absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-500 opacity-100"
+                    style="background-image: url('MOTOR_CARRETILLA_TALLER.jpg')"></div>
+
+                  <div class="mini-slide absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-500 opacity-0 pointer-events-none"
+                    style="background-image: url('MOTOR_CARRETILLA_TALLER_1.jpg')"></div>
+
+                  <div class="mini-slide absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-500 opacity-0 pointer-events-none"
+                    style="background-image: url('MOTOR_CARRETILLA_TALLER_2.jpg')"></div>
+                  
+                  <div class="mini-slide absolute inset-0 w-full h-full bg-cover bg-center transition-opacity duration-500 opacity-0 pointer-events-none"
+                    style="background-image: url('MOTOR_CARRETILLA_TALLER_3.jpg')"></div>
+
+                  <!-- Botón anterior -->
+                  <button type="button" aria-label="Imagen anterior"
+                    class="mini-prev absolute left-1.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded bg-primary/75 hover:bg-primary text-white flex items-center justify-center transition-colors cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+                  </button>
+
+                  <!-- Botón siguiente -->
+                  <button type="button" aria-label="Imagen siguiente"
+                    class="mini-next absolute right-1.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded bg-primary/75 hover:bg-primary text-white flex items-center justify-center transition-colors cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+                  </button>
+
+                  <!-- Puntos indicadores -->
+                  <div class="absolute bottom-1.5 inset-x-0 flex items-center justify-center gap-1.5 z-10">
+                    <button type="button" aria-label="Diapositiva 1"
+                      class="mini-dot w-2 h-2 rounded-full bg-white shadow transition-opacity opacity-100 cursor-pointer"></button>
+                    <button type="button" aria-label="Diapositiva 2"
+                      class="mini-dot w-2 h-2 rounded-full bg-white shadow transition-opacity opacity-50 cursor-pointer"></button>
+                    <button type="button" aria-label="Diapositiva 3"
+                      class="mini-dot w-2 h-2 rounded-full bg-white shadow transition-opacity opacity-50 cursor-pointer"></button>
+                  </div>
                 </div>
                 <div class="p-space-md">
                   <div class="flex items-center justify-between gap-space-xs mb-space-xs">
